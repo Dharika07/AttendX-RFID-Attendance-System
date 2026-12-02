@@ -69,4 +69,4 @@ Project submitted at **K.R. Mangalam University, Gurugram** (B.Tech CSE – AI &
 **Faculty:** Dr. Niraj Kumar Pathak | **Section:** G
 
 ## Documentation
-See the full project report: [`AttendX_RFID_Attendance_Report.pdf`](./AttendX_RFID_Attendance_Report.pdf)
+See the full project report: [`AttendX_RFID_Attendence_Report.pdf`](./AttendX_RFID_Attendence_Report.pdf)
