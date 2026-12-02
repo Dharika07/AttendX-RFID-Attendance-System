@@ -1,4 +1,4 @@
-t# AttendX – RFID Based Attendance System with Google Sheets
+# AttendX – RFID Based Attendance System with Google Sheets
 
 An IoT-based attendance system built with a **NodeMCU ESP8266** and an **RC522 RFID reader**. When a student taps an RFID card, the UID is read, matched with the student's name, shown on a 16x2 LCD, confirmed with a buzzer, and uploaded over Wi-Fi to a **Google Sheet** through a **Google Apps Script** web app.
 
