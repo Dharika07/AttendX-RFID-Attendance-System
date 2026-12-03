@@ -10,7 +10,7 @@
 #define BUZZER D4
 
 const char* ssid = "OnePlus Nord";
-const char* password = "dharika710";
+const char* password = "XXXXXXX";
 const char* host = "script.google.com";
 String GAS_ID = "AKfycbwnu1hvkUzB6_yG5qMZ8ZRH8Dbbk6-XmjmYl_YNmTO1DT_dobdykB4mfGqrJOyd6ply";
 
